@@ -1,0 +1,8 @@
+⚙️ Compilación y Ejecución
+Requisitos
+
+Compilador C++17 o superior
+
+Sistema operativo compatible (Windows, Linux, macOS)
+
+Visual Studio Code (opcional, pero recomendado)
