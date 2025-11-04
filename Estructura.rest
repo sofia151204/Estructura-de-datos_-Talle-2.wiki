@@ -1,3 +1,6 @@
+## 📁 Estructura del Proyecto
+
+```text
 Estructura-de-datos_-Talle-2-main/
 │
 ├── README.md
