@@ -1,5 +1,4 @@
-📚 Wiki del Proyecto: Estructura de Datos — Taller 2
-🧩 Descripción General
+# Proyecto: Estructura de Datos — Taller 2 (COLORETO)
 
 Este proyecto implementa una simulación de un juego de cartas, diseñado como parte de un taller de Estructura de Datos en C++.
 Su objetivo principal es aplicar conceptos de programación orientada a objetos (POO), manejo de colecciones dinámicas, y la organización modular del código mediante clases y ficheros.
